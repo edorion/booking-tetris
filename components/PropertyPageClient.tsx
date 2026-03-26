@@ -110,6 +110,7 @@ export function PropertyPageClient({ propertyId }: PropertyPageClientProps) {
               bookings={proposedBookings}
               title="Proposed Calendar"
               description="Planning calendar. Overlapping bookings are allowed."
+              addMode="csv"
               onAddBooking={addProposedBooking}
             />
           </section>
@@ -119,6 +120,7 @@ export function PropertyPageClient({ propertyId }: PropertyPageClientProps) {
               bookings={confirmedBookings}
               title="Confirmed Calendar"
               description="Operational calendar. Overlapping bookings are blocked."
+              addMode="manual"
               onAddBooking={addConfirmedBooking}
             />
           </section>

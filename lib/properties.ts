@@ -19,6 +19,8 @@ export type Property = {
 export type Booking = {
   id: string;
   guestName: string;
+  guestType?: string;
+  notes?: string;
   startDate: string;
   endDate: string;
   roomId: string;
@@ -137,6 +139,8 @@ export function createSeedBookings(property: Property): Booking[] {
     return {
       id: `${property.id}-${unit.bedId}`,
       guestName: ["Taylor", "Jordan", "Morgan"][index] ?? "Guest",
+      guestType: "Standard",
+      notes: "",
       startDate: start.toISOString().split("T")[0],
       endDate: end.toISOString().split("T")[0],
       roomId: unit.roomId,
