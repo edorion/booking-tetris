@@ -28,7 +28,7 @@ export type Booking = {
 export const PROPERTIES: Property[] = [
   {
     id: "seaside-house",
-    name: "Seaside House",
+    name: "Mt Buller",
     location: "Santa Barbara",
     rooms: [
       {
@@ -51,7 +51,7 @@ export const PROPERTIES: Property[] = [
   },
   {
     id: "cedar-lodge",
-    name: "Cedar Lodge",
+    name: "Falls Creek",
     location: "Lake Tahoe",
     rooms: [
       {
@@ -74,7 +74,7 @@ export const PROPERTIES: Property[] = [
   },
   {
     id: "city-loft",
-    name: "City Loft",
+    name: "Mt Hotham",
     location: "Chicago",
     rooms: [
       {
@@ -97,7 +97,7 @@ export const PROPERTIES: Property[] = [
   },
   {
     id: "garden-villa",
-    name: "Garden Villa",
+    name: "Thredbo",
     location: "Austin",
     rooms: [
       {
